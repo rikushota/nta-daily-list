@@ -1,16 +1,21 @@
 {
   "service_name": "新設法人デイリー",
-  "last_updated": "2026-12-11T08:00:04+09:00",
-  "latest_date": "2026-12-10",
+  "last_updated": "2026-12-12T08:00:04+09:00",
+  "latest_date": "2026-12-11",
   "update_time_label": "毎朝8時",
-  "total_records": 1621666,
-  "latest_added_count": 430,
-  "latest_csv_url": "/data/latest/nta_new_2026-12-10.csv",
+  "total_records": 1622638,
+  "latest_added_count": 475,
+  "latest_csv_url": "/data/latest/nta_new_2026-12-11.csv",
   "archive_base_url": "/data/archive/",
   "archive_available_from": "2015-10",
   "source": "国税庁 法人番号公表サイト",
   "source_url": "https://www.houjin-bangou.nta.go.jp/",
   "recent_updates": [
+    {
+      "date": "2026-12-11",
+      "added": 475,
+      "total": 1622638
+    },
     {
       "date": "2026-12-10",
       "added": 430,
@@ -30,11 +35,6 @@
       "date": "2026-12-07",
       "added": 562,
       "total": 1618894
-    },
-    {
-      "date": "2026-12-04",
-      "added": 685,
-      "total": 1617800
     }
   ]
 }
